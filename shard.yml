@@ -1,0 +1,10 @@
+name: ara5989
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Know-How Curator — Archive of old rural life photos (ARA 5989, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5989:
+    main: src/main.cr
